@@ -5,7 +5,7 @@ This module provides the core join_operations functionality for MathForge's
 Dataset Management Engine. It includes data structures, algorithms, and utilities
 for high-performance mathematical computation.
 
-This file is auto-generated from MathForge source templates.
+Part of the MathForge Dataset Engine computational subsystem.
 """
 
 from __future__ import annotations
@@ -163,7 +163,7 @@ class JoinOperationsA0:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -307,7 +307,7 @@ class JoinOperationsB1:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -451,7 +451,7 @@ class JoinOperationsC2:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -595,7 +595,7 @@ class JoinOperationsD3:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -739,7 +739,7 @@ class JoinOperationsE4:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -883,7 +883,7 @@ class JoinOperationsF5:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1027,7 +1027,7 @@ class JoinOperationsG6:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1171,7 +1171,7 @@ class JoinOperationsH7:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1315,7 +1315,7 @@ class JoinOperationsI8:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1459,7 +1459,7 @@ class JoinOperationsJ9:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1603,7 +1603,7 @@ class JoinOperationsK10:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1747,7 +1747,7 @@ class JoinOperationsL11:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1820,3 +1820,9 @@ class Registry:
         if klass is None:
             raise KeyError(f'Unknown class: {name}')
         return klass(**kwargs)
+
+MODULE_METADATA = {
+    'engine': 'dataset_engine',
+    'module': 'join_operations',
+    'stability': 'stable',
+}
