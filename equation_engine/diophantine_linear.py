@@ -5,7 +5,7 @@ This module provides the core diophantine_linear functionality for MathForge's
 Equation Solving Engine. It includes data structures, algorithms, and utilities
 for high-performance mathematical computation.
 
-This file is auto-generated from MathForge source templates.
+Part of the MathForge Equation Engine computational subsystem.
 """
 
 from __future__ import annotations
@@ -163,7 +163,7 @@ class DiophantineLinearA0:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -307,7 +307,7 @@ class DiophantineLinearB1:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -451,7 +451,7 @@ class DiophantineLinearC2:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -595,7 +595,7 @@ class DiophantineLinearD3:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -739,7 +739,7 @@ class DiophantineLinearE4:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -883,7 +883,7 @@ class DiophantineLinearF5:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1027,7 +1027,7 @@ class DiophantineLinearG6:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1171,7 +1171,7 @@ class DiophantineLinearH7:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1315,7 +1315,7 @@ class DiophantineLinearI8:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1459,7 +1459,7 @@ class DiophantineLinearJ9:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1603,7 +1603,7 @@ class DiophantineLinearK10:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1747,7 +1747,7 @@ class DiophantineLinearL11:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1820,3 +1820,9 @@ class Registry:
         if klass is None:
             raise KeyError(f'Unknown class: {name}')
         return klass(**kwargs)
+
+MODULE_METADATA = {
+    'engine': 'equation_engine',
+    'module': 'diophantine_linear',
+    'stability': 'stable',
+}
