@@ -13,8 +13,8 @@ services:
       - MATHFORGE_ENV=production
       - MATHFORGE_HOST=0.0.0.0
       - MATHFORGE_PORT=8000
-      - REDIS_URL=redis://redis:6379/0
-      - DATABASE_URL=postgresql://mathforge:mathforge@postgres:5432/mathforge
+      - REDIS_URL=${REDIS_URL:-redis://redis:6379/0}
+      - DATABASE_URL=${DATABASE_URL:?Set DATABASE_URL in environment or .env}
     depends_on:
       - redis
       - postgres
@@ -47,9 +47,9 @@ services:
     image: postgres:15-alpine
     container_name: mathforge-postgres
     environment:
-      POSTGRES_USER: mathforge
-      POSTGRES_PASSWORD: mathforge
-      POSTGRES_DB: mathforge
+      POSTGRES_USER: ${POSTGRES_USER:-mathforge}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in environment or .env}
+      POSTGRES_DB: ${POSTGRES_DB:-mathforge}
     ports:
       - "5432:5432"
     volumes:
@@ -63,8 +63,8 @@ services:
     container_name: mathforge-worker
     command: celery -A app.worker worker --loglevel=info
     environment:
-      - REDIS_URL=redis://redis:6379/0
-      - DATABASE_URL=postgresql://mathforge:mathforge@postgres:5432/mathforge
+      - REDIS_URL=${REDIS_URL:-redis://redis:6379/0}
+      - DATABASE_URL=${DATABASE_URL:?Set DATABASE_URL in environment or .env}
     depends_on:
       - redis
       - postgres
