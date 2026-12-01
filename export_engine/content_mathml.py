@@ -5,7 +5,7 @@ This module provides the core content_mathml functionality for MathForge's
 Export Engine. It includes data structures, algorithms, and utilities
 for high-performance mathematical computation.
 
-This file is auto-generated from MathForge source templates.
+Part of the MathForge Export Engine computational subsystem.
 """
 
 from __future__ import annotations
@@ -163,7 +163,7 @@ class ContentMathmlA0:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -307,7 +307,7 @@ class ContentMathmlB1:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -451,7 +451,7 @@ class ContentMathmlC2:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -595,7 +595,7 @@ class ContentMathmlD3:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -739,7 +739,7 @@ class ContentMathmlE4:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -883,7 +883,7 @@ class ContentMathmlF5:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1027,7 +1027,7 @@ class ContentMathmlG6:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1171,7 +1171,7 @@ class ContentMathmlH7:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1315,7 +1315,7 @@ class ContentMathmlI8:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1459,7 +1459,7 @@ class ContentMathmlJ9:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1603,7 +1603,7 @@ class ContentMathmlK10:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1747,7 +1747,7 @@ class ContentMathmlL11:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1820,3 +1820,9 @@ class Registry:
         if klass is None:
             raise KeyError(f'Unknown class: {name}')
         return klass(**kwargs)
+
+MODULE_METADATA = {
+    'engine': 'export_engine',
+    'module': 'content_mathml',
+    'stability': 'stable',
+}
