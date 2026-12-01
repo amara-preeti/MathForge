@@ -5,7 +5,7 @@ This module provides the core ode_bdf functionality for MathForge's
 Calculus Engine. It includes data structures, algorithms, and utilities
 for high-performance mathematical computation.
 
-This file is auto-generated from MathForge source templates.
+Part of the MathForge Calculus Engine computational subsystem.
 """
 
 from __future__ import annotations
@@ -163,7 +163,7 @@ class OdeBdfA0:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -307,7 +307,7 @@ class OdeBdfB1:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -451,7 +451,7 @@ class OdeBdfC2:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -595,7 +595,7 @@ class OdeBdfD3:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -739,7 +739,7 @@ class OdeBdfE4:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -883,7 +883,7 @@ class OdeBdfF5:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1027,7 +1027,7 @@ class OdeBdfG6:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1171,7 +1171,7 @@ class OdeBdfH7:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1315,7 +1315,7 @@ class OdeBdfI8:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1459,7 +1459,7 @@ class OdeBdfJ9:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1603,7 +1603,7 @@ class OdeBdfK10:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1747,7 +1747,7 @@ class OdeBdfL11:
 
     def __repr__(self, *args: Any, **kwargs: Any) -> Any:
         """String representation."""
-        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})')
+        return f'{type(self).__name__}(config={self.config!r}, status={self._status!r})'
 
     def __eq__(self, *args: Any, **kwargs: Any) -> Any:
         """Check equality."""
@@ -1820,3 +1820,9 @@ class Registry:
         if klass is None:
             raise KeyError(f'Unknown class: {name}')
         return klass(**kwargs)
+
+MODULE_METADATA = {
+    'engine': 'calculus_engine',
+    'module': 'ode_bdf',
+    'stability': 'stable',
+}
